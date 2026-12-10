@@ -1,7 +1,7 @@
 # Visualizing fire scars from Eaton and Palisades Fire 2025
 
 ![Altadena on Jan 8 2025](images/3-altadena-GettyImages-2254374340.jpeg)
-Palisades Fire seen in the business district of Altadena on January 8, 2025.
+*Palisades Fire seen in the business district of Altadena on January 8, 2025 [Lloyd 2026](https://www.nbclosangeles.com/news/california-wildfires/eaton-palisades-fires-rebuilding-images-then-now-la-widlfires/3827252/)*
 
 ### About
 In recent years, destructive wildfires in California seem to be in the news more frequently. Just last year in 2025, the Los Angeles wildfire made global headlines regarding its strength, ferocity, and difficulty to contain.
@@ -33,7 +33,7 @@ The data is not housed in this repository due to the file size.
 * 10m Annual Land Use Land Cover (9-class) V2 derived from the ESA Sentinel-2 imagery at 10m resolution from [ESRI](https://planetarycomputer.microsoft.com/dataset/io-lulc-annual-v02#overview)
 
 ### References
-“10m Annual Land Use Land Cover (9-Class) V2.” 2023. Esri. https://planetarycomputer.microsoft.com/dataset/io-lulc-annual-v02#overview.
+“10m Annual Land Use Land Cover (9-Class) V2.” 2023. Esri. https://planetarycomputer.microsoft.com/dataset/io-lulc-annual-v02#overview.\
 U.S. Geological Survey. (2025). *Landsat 8*. Microsoft. [Accessed Nov 18, 2026]\
 Wallin, Kimberly. (2026). *Fire Perimeters*. California Department of Forestry and Fire Protection. [Accessed Nov 18, 2026]
 
