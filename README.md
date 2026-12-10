@@ -28,10 +28,12 @@ With these devastating fires, we want to find out what the land cover was before
 
 ### Data
 The data is not housed in this repository due to the file size.
-* `fire25_1.gdb`: Downloaded from [CAL FIRE](https://www.fire.ca.gov/what-we-do/fire-resource-assessment-program/fire-perimeters)
-* `landsat8-2025-02-23-palisades-eaton.nc`: Downloaded from EDS220 class folder
+* `fire25_1.gdb`: Fire perimeter data downloaded from [CAL FIRE](https://www.fire.ca.gov/what-we-do/fire-resource-assessment-program/fire-perimeters)
+* `landsat8-2025-02-23-palisades-eaton.nc`: Landsat Collection 2 Level-2 collected by the Landsat8 satellite from the [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2#overview)
+* 10m Annual Land Use Land Cover (9-class) V2 derived from the ESA Sentinel-2 imagery at 10m resolution from [ESRI](https://planetarycomputer.microsoft.com/dataset/io-lulc-annual-v02#overview)
 
 ### References
+“10m Annual Land Use Land Cover (9-Class) V2.” 2023. Esri. https://planetarycomputer.microsoft.com/dataset/io-lulc-annual-v02#overview.
 U.S. Geological Survey. (2025). *Landsat 8*. Microsoft. [Accessed Nov 18, 2026]\
 Wallin, Kimberly. (2026). *Fire Perimeters*. California Department of Forestry and Fire Protection. [Accessed Nov 18, 2026]
 
