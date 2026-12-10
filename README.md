@@ -4,30 +4,31 @@
 Palisades Fire seen in the business district of Altadena on January 8, 2025.
 
 ### About
+In recent years, destructive wildfires in California seem to be in the news more frequently. Just last year in 2025, the Los Angeles wildfire made global headlines regarding its strength, ferocity, and difficulty to contain.
+
+Part 1:
 We are interested in using Landsat8 bands data to create a false color imagery in order to see fire scars for the Eaton and Palisades fires in Los Angeles in 2025. These were the two most devasting fires for the season. We create a false color map to show the scars. All the analysis is done in notebook `hwk4-task2-false-color-loo.ipynb`.
 
-### Highlights:
-- Exploration of data with `geopandas` and `xarray`
-- Cleaning geospatial data
-- Subsetting `rioxarray` data
-- Plotting geospatial data with layers
+Part 2:
+With these devastating fires, we want to find out what the land cover was before. We use land cover data from the Microsoft Planetary Computer to map and spatially sort land cover use by area. All the analysis is done in notebook `week-9-land-cover-stats-STUDENTS.ipynb`.
 
 ### Repo Structure
 ```
 .
+├── data
+│   ├── fire25_1.gdb                              # CAL FIRE Wildfire Fire Perimeter data
+│   └── landsat8-2025-02-23-palisades-eaton.nc    # Landsat8 data
+├── images
+│   └── 3-altadena-GettyImages-2254374340.jpeg    # Photo of Altadena during the Eaton wildfire
+├── land-cover-stats-notes.ipynb                  # Land cover use for Palisades and Eaton wildfire perimeter notes from lecture
 ├── LICENSE
 ├── README.md
-├── .gitignore
-│   └── data
-│      ├── fire25_1.gdb
-│      └── landsat8-2025-02-23-palisades-eaton.nc
-├── hwk4-task2-false-color-loo.ipynb # Jupyter notebook with visualization analysis
-└── hwk4-task2-false-color-loo.pdf   # PDF of visualization analysis Jupyter notebook
+└── wildfire-false-color-imagery.ipynb            # True and false color imagery analysis in Jupyter notebook format
 ```
 
 ### Data
 The data is not housed in this repository due to the file size.
-* `fire25_1.gdb`: Downloaded from CAL FIRE
+* `fire25_1.gdb`: Downloaded from [CAL FIRE](https://www.fire.ca.gov/what-we-do/fire-resource-assessment-program/fire-perimeters)
 * `landsat8-2025-02-23-palisades-eaton.nc`: Downloaded from EDS220 class folder
 
 ### References
