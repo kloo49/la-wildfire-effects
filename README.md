@@ -34,6 +34,7 @@ The data is not housed in this repository due to the file size.
 
 ### References
 * “10m Annual Land Use Land Cover (9-Class) V2.” 2023. Esri. https://planetarycomputer.microsoft.com/dataset/io-lulc-annual-v02#overview.
+* Galaz García, C. (n.d.). “19 Land Cover Statistics.” https://meds-eds-220.github.io/MEDS-eds-220-course/book/chapters/lesson-17-raster-wrangling/lesson-17-raster-wrangling.html.
 * U.S. Geological Survey. (2025). *Landsat 8*. Microsoft. [Accessed Nov 18, 2026]
 * Wallin, Kimberly. (2026). *Fire Perimeters*. California Department of Forestry and Fire Protection. [Accessed Nov 18, 2026]
 
