@@ -1,7 +1,7 @@
 # Visualizing fire scars from Eaton and Palisades Fire 2025
 
 ![Altadena on Jan 8 2025](images/3-altadena-GettyImages-2254374340.jpeg)
-*Palisades Fire seen in the business district of Altadena on January 8, 2025 [Lloyd 2026](https://www.nbclosangeles.com/news/california-wildfires/eaton-palisades-fires-rebuilding-images-then-now-la-widlfires/3827252/)*
+*Eaton Fire seen in the business district of Altadena on January 8, 2025 [Lloyd 2026](https://www.nbclosangeles.com/news/california-wildfires/eaton-palisades-fires-rebuilding-images-then-now-la-widlfires/3827252/)*
 
 ### About
 In recent years, destructive wildfires in California seem to be in the news more frequently. Just last year in 2025, the Los Angeles wildfire made global headlines regarding its strength, ferocity, and difficulty to contain.
