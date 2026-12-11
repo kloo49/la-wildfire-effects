@@ -41,4 +41,5 @@ The data is not housed in this repository due to the file size.
 ### Acknowledgements
 Author: Kelly Loo\
 Intructor: Carmen Galaz García\
-Teaching Assistant: Fatiq Nadeem
+Teaching Assistant: Fatiq Nadeem\
+Course: EDS 220 - Working with Environmental Datasets
